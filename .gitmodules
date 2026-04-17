@@ -1,0 +1,12 @@
+[submodule "extern/SameBoy"]
+	path = extern/SameBoy
+	url = https://github.com/LIJI32/SameBoy.git
+[submodule "extern/rgbds"]
+	path = extern/rgbds
+	url = https://github.com/gbdev/rgbds.git
+[submodule "extern/miniz"]
+	path = extern/miniz
+	url = https://github.com/richgel999/miniz.git
+[submodule "extern/json"]
+	path = extern/json
+	url = https://github.com/nlohmann/json.git
